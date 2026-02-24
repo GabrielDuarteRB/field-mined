@@ -15,7 +15,7 @@ class Game():
             print('='* self.dimensions * 5)
             self.printBoard(board=self.board)
             print('')
-            print('Você Perdeu!')
+            print('YOU LOST')
             print('='* self.dimensions * 5)
         else:
             os.system('cls')
